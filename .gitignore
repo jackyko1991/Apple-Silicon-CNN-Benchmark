@@ -1,0 +1,28 @@
+# Data
+data/
+
+# Pixi
+.pixi/
+
+# ML Models
+*.pt
+*.pth
+*.h5
+*.keras
+*.mlx
+
+# Logs
+log/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

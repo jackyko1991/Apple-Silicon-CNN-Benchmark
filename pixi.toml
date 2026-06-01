@@ -1,0 +1,24 @@
+[project]
+name = "ml-benchmark"
+version = "0.1.0"
+description = "Compare MLX, PyTorch, and TensorFlow training speed on MNIST"
+channels = ["conda-forge"]
+platforms = ["osx-arm64"]
+
+[dependencies]
+python = "3.11.*"
+numpy = "*"
+tqdm = "*"
+pandas = "*"
+tensorboard = "*"
+matplotlib = "*"
+
+[pypi-dependencies]
+mlx = "*"
+torch = "*"
+torchvision = "*"
+tensorflow = "*"
+tensorflow-metal = "*"
+
+[tasks]
+benchmark = "python benchmark.py"
